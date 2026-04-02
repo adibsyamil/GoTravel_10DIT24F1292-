@@ -1,0 +1,18 @@
+body {
+  background: #f8f9fa;
+  font-family: Arial;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.nav-link.active {
+  color: yellow !important;
+  font-weight: bold;
+}
+
+.carousel img {
+  height: 400px;
+  object-fit: cover;
+}
